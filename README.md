@@ -78,7 +78,7 @@ CNN achieved better test accuracy than ANN on the Fashion-MNIST dataset.
 
 The CNN model was tested on unseen test images. The following screenshot shows actual labels, predicted labels, and prediction confidence.
 
-![Model Predictions](screenshot/model%20prediction.png)
+![Model Predictions](./screenshot/model_prediction.png)
 
 ## Project Structure
 
